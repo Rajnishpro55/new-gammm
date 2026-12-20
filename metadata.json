@@ -1,0 +1,6 @@
+{
+  "name": "Rajnish 3D",
+  "description": "Massive 1000km open-world GTA-style 3D game starring Rajnish Joshi with drivable supercars, off-road 4x4 SUVs, Rajnish Joshi branded city buildings, and custom hero shirt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
